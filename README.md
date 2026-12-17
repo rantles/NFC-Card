@@ -14,5 +14,5 @@ I made my PCB on Kicad 10.0 :)
 
 ## 3D Model
 Here's how it looks in 3D view!
-![front of card](assets/front)
-![back of card](assets/back)
+![front of card](assets/front.png)
+![back of card](assets/back.png)
